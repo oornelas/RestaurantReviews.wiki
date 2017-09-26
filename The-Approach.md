@@ -1,5 +1,3 @@
-# The Approach
-
 The approach to a solution to this exercise was the following:
 
 ## The Ratings
